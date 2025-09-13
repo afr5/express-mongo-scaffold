@@ -41,7 +41,7 @@
     "@babel/register": "^7.4.4",
     "@babel/runtime": "^7.4.4",
     "app-module-path": "^2.2.0",
-    "axios": "^1.8.4",
+    "axios": "^1.12.0",
     "bcrypt": "^5.1.1",
     "body-parser": "^1.19.0",
     "bodymen": "^1.1.1",
